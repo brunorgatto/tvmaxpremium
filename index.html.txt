@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TV MAX PLAY - TV Online Premium</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #000;
+    color: #fff;
+    text-align: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+h1 {
+    color: #00ff88;
+    font-size: 28px;
+}
+
+p {
+    font-size: 18px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 15px 25px;
+    background: #00ff88;
+    color: #000;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.section {
+    margin-top: 40px;
+}
+
+.card {
+    background: #111;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚀 TV MAX PLAY</h1>
+<p>A melhor experiência em TV online com canais, filmes e séries!</p>
+
+<a class="btn" href="https://wa.me/5517981342523?text=Quero%20teste%20gratis%20da%20TV%20MAX">
+👉 TESTE GRÁTIS AGORA
+</a>
+
+<div class="section">
+<h2>📺 O que você vai ter acesso:</h2>
+
+<div class="card">✔ Canais ao vivo</div>
+<div class="card">✔ Filmes e séries atualizados</div>
+<div class="card">✔ Esportes (futebol ao vivo)</div>
+<div class="card">✔ Qualidade HD e Full HD</div>
+</div>
+
+<div class="section">
+<h2>💰 Planos</h2>
+<p>🔥 Apenas R$25/mês</p>
+<p>💥 Teste grátis disponível!</p>
+
+<a class="btn" href="https://wa.me/5517981342523?text=Quero%20teste%20gratis%20da%20TV%20MAX">
+📲 FALAR NO WHATSAPP
+</a>
+</div>
+
+<div class="section">
+<h2>⚡ Ativação rápida</h2>
+<p>Receba seu acesso em poucos minutos após o pagamento</p>
+</div>
+
+</div>
+
+</body>
+</html>
